@@ -1,0 +1,1048 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+
+    align-items: center;
+}
+
+@font-face {
+    font-family: "Monserat-M";
+    src: url(resource/fonts/Montserrat-Medium.ttf);
+}
+
+@font-face {
+    font-family: "Monserat-B";
+    src: url(resource/fonts/Montserrat-Bold.ttf);
+}
+
+@font-face {
+    font-family: "Monserat-SB";
+    src: url(resource/fonts/Montserrat-SemiBold.ttf);
+}
+
+header{
+    width: 100%;
+    font-family: "Monserat-M", sans-serif;
+}
+
+.upPart{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 2% 6%;
+    border-bottom: 1px solid #55a6308d;
+}
+
+.nonePlace{
+    width: 25%;
+}
+
+.callNumber{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.callNumber p{
+    font-size: 25px;
+    font-family: "Monserat-SB", sans-serif;
+}
+
+.russia{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+nav{
+    padding: 0% 5%;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: repeat(9, 10%);
+    justify-content: center;
+
+    text-align: center;
+
+    gap: 1%;
+    padding: 20px 0;
+
+    list-style: none;
+}
+
+nav ul li a{
+    color: #000;
+
+    text-decoration: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Первая секция + эта чушка налезающая */
+
+.mainSec{
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    padding: 5% 5%;
+    background-color: #ECFFEB;
+}
+
+.leftMain{
+    width: 50%;
+    height: 60%;
+
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    gap: 5%;
+    width: 50%;
+}
+
+.semiGray{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    color: #424242;
+}
+
+.Titile{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 64px;
+    color: #55A630;
+}
+
+.mediumGray{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 22px;
+    color: #424242;
+
+}
+
+.buttons{
+    height: 66px;
+
+    display: flex;
+    gap: 5%;
+}
+
+.greenButton{
+    width: 45%;
+    height: 100%;
+
+    font-family: "Monserat-M", sans-serif;
+    font-size: 18px;
+    border-style: none;
+    gap: 5%;
+
+    color: white;
+    background-color: #55A630;
+}
+
+.transperencyButton{
+    width: 45%;
+    height: 100%;
+
+    font-family: "Monserat-M", sans-serif;
+    font-size: 18px;
+    gap: 5%;
+
+    border-style: none;
+
+    background-color: transparent;
+    color: #55A630;
+    border: 1px solid #55A630;
+}
+
+.rightMain{
+    height: 100%;
+}
+
+.rightMain img{
+    height: 110%;
+}
+
+.statics{
+    width: 80%;
+    height: 20vh;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10%;
+
+
+    background-color: white;
+    box-shadow: 0 -5px 20px #42424223;
+    
+    position: relative;
+    bottom: 100px;
+    left: 10%;
+    
+}
+
+.factText{
+    text-align: center;
+}
+
+.factText h1{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 48px;
+    color: #55A630;
+}
+
+.factText p{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 18px;
+    color: #424242;
+}
+
+.medicsLearn{
+    width: 100%;
+    height: 100vh;
+}
+
+.aboutSec{
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 10% 10%;
+    gap: 8%;
+}
+
+.leftAbout img{
+    width: 80%;
+    height: auto;
+    object-fit: cover;
+}
+
+.rightAbout{
+    width: 60%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    gap: 5%;
+}
+
+.verhP{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    color: #424242;
+}
+
+.titleValmari{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 42px;
+    color: #424242;
+}
+
+.titleValmari span{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 42px;
+    color: #55A630;
+}
+
+.cheto{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    color: #424242;
+}
+
+.razvernut{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    gap: 15px;
+    justify-self: end;
+}
+
+.razvernut p{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    color: #55A630;
+}
+
+/* про косметику и обучение */
+
+.studCosmetic{
+    width: 100%;
+    height: 100vh;
+    padding: 5% 5%;
+}
+
+.titleCosmetic{
+    font-family: "Monserat-SB", sans-serif;
+    font-size: 28px;
+    text-align: center;
+    color: #424242;
+
+
+    margin-bottom: 60px;
+}
+
+.studCosmetic div{
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: auto auto;
+    /* row-gap: 1%; */
+}
+
+.verhCarts{
+    height: 50%;
+
+    display: grid;
+    grid-template-columns: repeat(2, 47.5%);
+    gap: 5%;
+}
+
+.nizCarts{
+    height: 50%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+}
+
+.img_carts1, .img_carts2, .img_carts3, .img_carts4, .img_carts5{
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding: 5%;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+.img_carts1 {
+    background-image: url('resource/backbrounds/1.png');
+}
+
+.img_carts2 {
+    background-image: url('resource/backbrounds/2.png');
+}
+
+.img_carts3 {
+    background-image: url('resource/backbrounds/3.png');
+}
+
+.img_carts4 {
+    background-image: url('resource/backbrounds/4.png');
+    align-items: start;
+}
+
+.img_carts5 {
+    background-image: url('resource/backbrounds/5.png');
+}
+
+.img_carts1 div{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    align-items: center;
+    gap: 5%;
+}
+
+.img_carts1 p:nth-child(1){
+    font-family: "Monserat-SB";
+    font-size: 32px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.img_carts2 p{
+    font-family: "Monserat-SB";
+    font-size: 32px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.img_carts3 p{
+    font-family: "Monserat-SB";
+    font-size: 32px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.img_carts4 p{
+    font-family: "Monserat-SB";
+    font-size: 32px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.img_carts5 p {
+    font-family: "Monserat-SB";
+    font-size: 32px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.img_carts1 p:nth-child(2){
+    font-family: "Monserat-M";
+    font-size: 18px;
+    color: white;
+}
+
+/* ищут */
+
+.searchModel{
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    padding: 5% 10%;
+    gap: 5%;
+}
+
+.leftSearch{
+    width: 80%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 5%;
+}
+
+.leftSearch h1{
+    font-family: "Monserat-B";
+    font-size: 48px;
+    color: #55A630;
+}
+
+.leftSearch p{
+    font-family: "Monserat-M";
+    font-size: 24px;
+    color: #424242;
+}
+
+.leftSearch button{
+    width: 70%;
+
+    border-style: none;
+    padding: 15px 40px;
+    
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    color: white;
+    background-color: #55A630;
+}
+
+.rightSearch img{
+    width: 100%;
+    height: auto;
+}
+
+/* почемы мы */
+
+.whyYou{
+    width: 100%;
+    height: 100vh;
+
+    padding: 5% 10%;
+}
+
+.titleWhy{
+    font-family: "Monserat-SB", sans-serif;
+    font-size: 48px;
+    text-align: center;
+
+    margin-bottom: 60px;
+    color: #424242;
+}
+
+.cartsWhy{
+    width: 100%;
+    height: 60%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+}
+
+.tablichka1, .tablichka2, .tablichka3{
+    height: 100%;
+    padding: 5%;
+    
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 5%;
+
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0px 5px 25px #42424232;
+}
+
+.tablichka1{
+    background-image: url('resource/backbrounds/01.png');
+}
+
+.tablichka2{
+    background-image: url('resource/backbrounds/02.png');
+
+}
+
+.tablichka3{
+    background-image: url('resource/backbrounds/03.png');
+
+}
+
+.tablichka h1{
+    font-family: "Monserat-SB";
+    font-size: 42px;
+    color: #424242;
+}
+
+.tablichka2 h1{
+    font-family: "Monserat-SB";
+    font-size: 42px;
+    color: #424242;
+}
+.tablichka3 h1{
+    font-family: "Monserat-SB";
+    font-size: 42px;
+    color: #424242;
+}
+
+.tablichka1 p{
+    font-family: "Monserat-M";
+    font-size: 20px;
+    color: #424242;
+}
+
+.tablichka2 p{
+    font-family: "Monserat-M";
+    font-size: 20px;
+    color: #424242;
+}
+
+.tablichka3 p {
+    font-family: "Monserat-M";
+    font-size: 20px;
+    color: #424242;
+}
+
+/* spechial sale */
+
+.specialSale{
+    width: 100%;
+    height: 100vh;
+
+    padding: 5% 10%;
+}
+
+.titleSpeshial{
+    font-family: "Monserat-SB";
+    font-size: 48px;
+    text-align: center;
+
+    color: #424242;
+    margin-bottom: 60px;
+}
+
+.imgline{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.cratochki{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5%;
+}
+
+.cratochki img{
+    width: 100%;
+    height: auto;
+}
+
+.rounds{
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    justify-content: center;
+    gap: 2%;
+}
+
+
+
+.roundGreen {
+    width: 24px;
+    height: 24px;
+    background-color: #55A630;
+    border-radius: 100%;
+}
+
+.roundWhiteGreen {
+    width: 24px;
+    height: 24px;
+    background-color: #B7ECB1;
+    border-radius: 100%;
+
+    align-items: center;
+}
+
+/* это батл реп, нахер всех */
+
+.buddyBagCall{
+    width: 100%;
+    height: 100vh;
+
+    justify-content: center;
+    align-items: center;
+    padding: 8% 15%;
+}
+
+.centerWidow{
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    justify-items: center;
+    grid-template-rows: repeat(5, auto);
+    gap: 5%;
+    padding: 5% 5%;
+
+    background-color: white;
+    box-shadow: 0 5px 30px #42424232;
+}
+
+.centerWidow h1{
+    font-family: "Monserat-SB", sans-serif;
+    font-size: 42px;
+    text-align: center;
+    color: #55A630;
+}
+
+.centerWidow p{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 24px;
+    text-align: center;
+
+
+    color: #424242;
+}
+
+.centerWidow input{
+    width: 50%;
+    padding: 15px 20px;
+
+    border: 1px solid #55A630;
+    font-family: "Monserat-M", sans-serif;
+    font-size: 18px;
+}
+
+.centerWidow button{
+    width: 50%;
+    height: 20%;
+
+
+    display: flex;
+    justify-content: center;
+
+    padding: 5%;
+    background-color: #55A630;
+    border-style: none;
+    
+    font-family: "Monserat-SB", sans-serif;
+    font-size: 32px;
+    color: white;
+
+}
+
+footer{
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.map{
+    width: 100%;
+    height: 100%;
+}
+
+.map img{
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.rightFooter{
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: 15% 20% 40% 10% 15%;
+    padding: 5% 10%;
+    background-color: #424242;
+}
+
+
+.mainPunkts {
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 50%;
+}
+
+.mainPunkts p:nth-child(1){
+    font-family: "Monserat-B", sans-serif;
+    font-size: 42px;
+    color: white;
+}
+
+.mainPunkts p:last-child{
+    font-family: "Monserat-M";
+    font-size: 32px;
+    color: white;
+}
+
+.navFooter{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10%;
+}
+
+.navFooter div{
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    gap: 20%;
+}
+
+.navFooter li{
+    list-style: none;
+}
+
+.logosFooter{
+    display: grid;
+    grid-template-columns: 60px 60px;
+    gap: 5%;
+}
+
+.logosFooter img{
+    width: 60px;
+    height: auto;
+}
+
+.rightFooter a{
+    color: white;
+    font-family: "Monserat-M";
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* vfcnth rkfcs */
+
+.masterClass{
+    width: 100%;
+    height: 100vh;
+
+    padding: 5% 10%;
+}
+
+.masterClass h1{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 20px;
+
+    color: #424242;
+}
+
+.masterClass h2{
+    font-family: "Monserat-SB", sans-serif;
+    font-size: 32px;
+    text-align: center;
+    color: #424242;
+    margin-bottom: 60px;
+}
+
+.centerCartsImage{
+    display: grid;
+    grid-template-columns: auto 0.5fr 0.5fr auto;
+    align-items: center;
+    gap: 10%;
+    margin-bottom: 40px;
+}
+
+.cartsMaster{
+    display: grid;
+    grid-template-rows: auto auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.verhImg{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.nizCartsMaster{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 3%;
+    gap: 3%;
+
+    background-color: white;
+}
+
+.leftNiz{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 5%;
+}
+
+.textPodpis{
+    font-family: "Monserat-M";
+    font-size: 14px;
+    color: #424242;
+}
+
+.semiboldText{
+    font-family: "Monserat-SB";
+    font-size: 16px;
+    color: #424242;
+}
+
+.rightNiz{
+    display: grid;
+    grid-template-rows: auto auto;
+}
+
+.rightNiz div:first-child{
+    background-color: #f1f8e9;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+.rightNiz div:first-child p{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+
+.rightNiz button{
+    background-color: #55A630;
+    border-style: none;
+}
+
+.rightNiz button img{
+    width: 25px;
+    height: auto;
+}
+
+/* gjcktlyzz ctw */
+
+.coursSection{
+    width: 100%;
+    height: 120vh;
+
+    padding: 5%;
+    position: relative;
+
+    bottom: 100px;
+}
+
+.titleCours{
+    font-family: "Monserat-B", sans-serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.coursSlider{
+    height: 100%;
+
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 5%;
+}
+
+.cardDiv{
+    height: 80%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+}
+
+.coursCard{
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: 30% 5% 20% 25%;
+    gap: 5%;
+    padding: 4%;
+
+    background-color: white;
+    box-shadow: 0 5px 20px #42424232;
+}
+
+.cardVerh{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    gap: 15px;
+}
+
+.greenStatus, .purpleStatus, .aquaStatus{
+    width: 40%;
+    height: 150%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 5px;
+
+}
+
+.greenStatus{
+    background-color: #55A630;
+}
+
+.purpleStatus{
+    background-color: #4340B4;
+}
+
+.aquaStatus{
+    background-color: #00A896;
+}
+
+
+.subTitle {
+    font-family: "Monserat-M", sans-serif;
+    font-size: 14px;
+    color: #424242;
+}
+
+.cardVerh h1, .cardTop h1{
+    font-family: "Monserat-SB";
+    font-size: 32px;
+}
+
+.cardVerh h1 .purple{
+    color: #4340B4;
+}
+
+.cardVerh h1 .green{
+    color: #55A630;
+}
+
+.cardVerh h1 .blue{
+    color: #00A896;
+}
+
+.cardVerh div p{
+    font-family: "Monserat-M";
+    font-size: 18px;
+    color: white;
+}
+
+.cardVerh div p.purple{
+    background-color: #4340B4;
+}
+
+.cardVerh div p.green{
+    background-color: #55A630;
+}
+
+.cardVerh div p.blue{
+    background-color: #00A896;
+}
+
+.chislo, .cardDate{
+    font-family: "Monserat-M", sans-serif;
+    font-size: 16px;
+    color: #424242;
+}
+
+.caca, .cardBody{
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 5%;
+    align-items: start;
+}
+
+.cartochki, .cardList{
+    display: grid;
+    grid-template-rows: repeat(4, auto);
+    gap: 5%;
+    padding-left: 15px;
+    border-left: 1px solid #55A630;
+}
+
+.cartochki p, .cardList p{
+    font-family: "Monserat-M";
+    font-size: 18px;
+    color: #424242;
+}
+
+.cardImage img {
+    width: 120px;
+    height: auto;
+    object-fit: contain;
+}
+
+.cardNiz{
+    display: grid;
+    grid-template-rows: repeat(3, auto);
+    gap: 5%;
+}
+
+.cardNiz p:nth-child(1){
+    font-family: "Monserat-SB";
+    font-size: 18px;
+    color: #424242;
+}
+
+.purpleBut, .greenBut, .aquaBut{
+    height: auto;
+
+    padding: 15px;
+    border-style: none;
+    color: white;
+    font-family: "Monserat-SB";
+    font-size: 16px;
+}
+
+.purpleBut{
+    background-color: #4340B4;
+}
+
+.greenBut{
+    background-color: #55A630;
+}
+
+.aquaBut{
+    background-color: #00A896;
+}
+
+.pochtiNoneColorBut{
+    padding: 5%;
+    border-style: none;
+    background-color: white;
+    color: #424242;
+    font-family: "Monserat-SB";
+    font-size: 18px;
+
+}
